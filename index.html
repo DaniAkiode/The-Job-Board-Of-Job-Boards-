@@ -46,38 +46,11 @@
     </section>
 
     <!-- ===== Board list ===== -->
-    <!-- In Stage 4 these hand-written cards are replaced by cards built from boards.json -->
+    <!-- The cards are built by js/app.js from data/boards.json -->
     <section aria-label="Job boards">
-      <p class="results-count">Showing 3 boards</p>
+      <p class="results-count" id="results-count" aria-live="polite">Loading boards…</p>
 
-      <ul class="board-list" id="board-list">
-        <li class="board-card">
-          <span class="niche-tag">Tech</span>
-          <h2 class="board-name">Technojobs</h2>
-          <p class="board-description">UK IT and technology jobs, from developers to support roles.</p>
-          <a class="visit-link" href="https://www.technojobs.co.uk" target="_blank" rel="noopener">
-            Visit board <span aria-hidden="true">→</span>
-          </a>
-        </li>
-
-        <li class="board-card">
-          <span class="niche-tag">Healthcare</span>
-          <h2 class="board-name">NHS Jobs</h2>
-          <p class="board-description">The official jobs site for the NHS in England and Wales.</p>
-          <a class="visit-link" href="https://www.jobs.nhs.uk" target="_blank" rel="noopener">
-            Visit board <span aria-hidden="true">→</span>
-          </a>
-        </li>
-
-        <li class="board-card">
-          <span class="niche-tag">Creative</span>
-          <h2 class="board-name">Arts Jobs</h2>
-          <p class="board-description">Jobs and opportunities in the UK arts and culture sector.</p>
-          <a class="visit-link" href="https://www.artsjobs.org.uk" target="_blank" rel="noopener">
-            Visit board <span aria-hidden="true">→</span>
-          </a>
-        </li>
-      </ul>
+      <ul class="board-list" id="board-list"></ul>
     </section>
 
   </main>
