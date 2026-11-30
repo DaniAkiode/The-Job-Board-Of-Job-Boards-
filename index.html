@@ -24,7 +24,6 @@
   <main class="container">
 
     <!-- ===== Controls: search + niche filter ===== -->
-    <!-- These don't work yet. Search is wired up in Stage 6, the filter in Stage 5. -->
     <section class="controls" aria-label="Find a job board">
       <label for="search" class="visually-hidden">Search job boards</label>
       <input
@@ -35,14 +34,8 @@
         autocomplete="off"
       >
 
-      <!-- In Stage 5 these buttons will be built from boards.json -->
-      <div class="niche-filter" id="niche-filter" role="group" aria-label="Filter by niche">
-        <button type="button" class="niche-button is-active" aria-pressed="true">All</button>
-        <button type="button" class="niche-button" aria-pressed="false">Tech</button>
-        <button type="button" class="niche-button" aria-pressed="false">Healthcare</button>
-        <button type="button" class="niche-button" aria-pressed="false">Creative</button>
-        <button type="button" class="niche-button" aria-pressed="false">Education</button>
-      </div>
+      <!-- The niche buttons are built by js/app.js from the niches in boards.json -->
+      <div class="niche-filter" id="niche-filter" role="group" aria-label="Filter by niche"></div>
     </section>
 
     <!-- ===== Board list ===== -->
@@ -51,6 +44,13 @@
       <p class="results-count" id="results-count" aria-live="polite">Loading boards…</p>
 
       <ul class="board-list" id="board-list"></ul>
+
+      <!-- Shown by js/app.js when no boards match the search/filter -->
+      <div class="empty-state" id="empty-state" hidden>
+        <p class="empty-title">No boards found</p>
+        <p>Try a different search, or look across all niches.</p>
+        <button type="button" class="clear-button" id="clear-filters">Clear search and filters</button>
+      </div>
     </section>
 
   </main>
