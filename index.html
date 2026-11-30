@@ -4,10 +4,90 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>JoJ - The Job Board of Job Boards</title>
+  <meta name="description" content="Find UK job boards that specialise in your field, not just the generic ones.">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-  <!-- Page content is built in Stage 3 -->
+
+  <!-- ===== Header ===== -->
+  <header class="site-header">
+    <div class="container">
+      <a href="/" class="logo">JoJ</a>
+      <h1 class="headline">The job board of job boards</h1>
+      <p class="pitch">
+        Stop searching where everyone else is. Find UK job boards that
+        specialise in your field.
+      </p>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- ===== Controls: search + niche filter ===== -->
+    <!-- These don't work yet. Search is wired up in Stage 6, the filter in Stage 5. -->
+    <section class="controls" aria-label="Find a job board">
+      <label for="search" class="visually-hidden">Search job boards</label>
+      <input
+        type="search"
+        id="search"
+        class="search"
+        placeholder="Search boards, e.g. NHS"
+        autocomplete="off"
+      >
+
+      <!-- In Stage 5 these buttons will be built from boards.json -->
+      <div class="niche-filter" id="niche-filter" role="group" aria-label="Filter by niche">
+        <button type="button" class="niche-button is-active" aria-pressed="true">All</button>
+        <button type="button" class="niche-button" aria-pressed="false">Tech</button>
+        <button type="button" class="niche-button" aria-pressed="false">Healthcare</button>
+        <button type="button" class="niche-button" aria-pressed="false">Creative</button>
+        <button type="button" class="niche-button" aria-pressed="false">Education</button>
+      </div>
+    </section>
+
+    <!-- ===== Board list ===== -->
+    <!-- In Stage 4 these hand-written cards are replaced by cards built from boards.json -->
+    <section aria-label="Job boards">
+      <p class="results-count">Showing 3 boards</p>
+
+      <ul class="board-list" id="board-list">
+        <li class="board-card">
+          <span class="niche-tag">Tech</span>
+          <h2 class="board-name">Technojobs</h2>
+          <p class="board-description">UK IT and technology jobs, from developers to support roles.</p>
+          <a class="visit-link" href="https://www.technojobs.co.uk" target="_blank" rel="noopener">
+            Visit board <span aria-hidden="true">→</span>
+          </a>
+        </li>
+
+        <li class="board-card">
+          <span class="niche-tag">Healthcare</span>
+          <h2 class="board-name">NHS Jobs</h2>
+          <p class="board-description">The official jobs site for the NHS in England and Wales.</p>
+          <a class="visit-link" href="https://www.jobs.nhs.uk" target="_blank" rel="noopener">
+            Visit board <span aria-hidden="true">→</span>
+          </a>
+        </li>
+
+        <li class="board-card">
+          <span class="niche-tag">Creative</span>
+          <h2 class="board-name">Arts Jobs</h2>
+          <p class="board-description">Jobs and opportunities in the UK arts and culture sector.</p>
+          <a class="visit-link" href="https://www.artsjobs.org.uk" target="_blank" rel="noopener">
+            Visit board <span aria-hidden="true">→</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>JoJ lists job boards, not jobs. Each link takes you to the board's own website.</p>
+    </div>
+  </footer>
 
   <script src="js/app.js"></script>
 </body>
