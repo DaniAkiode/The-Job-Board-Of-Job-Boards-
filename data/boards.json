@@ -1,1 +1,80 @@
-[]
+[
+  {
+    "name": "Technojobs",
+    "url": "https://www.technojobs.co.uk",
+    "niche": "Tech",
+    "description": "UK IT and technology jobs, from developers to support roles."
+  },
+  {
+    "name": "NHS Jobs",
+    "url": "https://www.jobs.nhs.uk",
+    "niche": "Healthcare",
+    "description": "The official jobs site for the NHS in England and Wales."
+  },
+  {
+    "name": "Nursing Times Jobs",
+    "url": "https://www.nursingtimesjobs.com",
+    "niche": "Healthcare",
+    "description": "Nursing and midwifery jobs across the UK."
+  },
+  {
+    "name": "Tes",
+    "url": "https://www.tes.com/jobs",
+    "niche": "Education",
+    "description": "Teaching and school jobs in the UK and abroad."
+  },
+  {
+    "name": "jobs.ac.uk",
+    "url": "https://www.jobs.ac.uk",
+    "niche": "Education",
+    "description": "Academic, research and university jobs."
+  },
+  {
+    "name": "Arts Jobs",
+    "url": "https://www.artsjobs.org.uk",
+    "niche": "Creative",
+    "description": "Jobs and opportunities in the UK arts and culture sector."
+  },
+  {
+    "name": "The Dots",
+    "url": "https://www.the-dots.com",
+    "niche": "Creative",
+    "description": "Jobs and freelance work in the creative industries."
+  },
+  {
+    "name": "Creativepool",
+    "url": "https://creativepool.com",
+    "niche": "Creative",
+    "description": "Jobs in design, advertising and creative agencies."
+  },
+  {
+    "name": "CharityJob",
+    "url": "https://www.charityjob.co.uk",
+    "niche": "Charity",
+    "description": "UK charity and non-profit jobs."
+  },
+  {
+    "name": "Civil Service Jobs",
+    "url": "https://www.civilservicejobs.service.gov.uk",
+    "niche": "Public Sector",
+    "description": "The official site for UK Civil Service jobs."
+  },
+  {
+    "name": "TotallyLegal",
+    "url": "https://www.totallylegal.com",
+    "niche": "Legal",
+    "description": "Jobs for lawyers, paralegals and legal support staff."
+  },
+  {
+    "name": "eFinancialCareers",
+    "url": "https://www.efinancialcareers.co.uk",
+    "niche": "Finance",
+    "description": "Jobs in finance, banking and fintech."
+  },
+  {
+    "name": "Leisurejobs",
+    "url": "https://www.leisurejobs.com",
+    "niche": "Hospitality",
+    "description": "Jobs in leisure, fitness, sport and hospitality."
+  }
+]
